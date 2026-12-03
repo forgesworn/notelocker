@@ -5,6 +5,8 @@
 > a CLI and library that speaks lnurl-vault's serial command set over either
 > framing, so one tool drives an lnurl-vault and a heartwood alike.
 
+Needs: Node.js 22+ and a USB-attached note-locker device. No internet, no account. It handles Lightning bearer notes but needs no Lightning backend of its own.
+
 For anyone scripting or operating a note locker device: minting notes,
 listing and spending them, or provisioning LUD-25 seed-recoverable notes.
 `--transport auto` works out whether the attached device is framed

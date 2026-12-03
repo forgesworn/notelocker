@@ -2,6 +2,8 @@
 
 One CLI for LNURLcash bearer-note locker devices.
 
+**Needs:** Node.js 22+ and a USB-attached note-locker device. No internet, no account. It handles Lightning bearer notes but needs no Lightning backend of its own.
+
 Plug in a locker, ask it what it is holding, mint a secret on it, release one
 when you need to spend. It speaks [lnurl-vault]'s serial command set, and it
 speaks it over either framing, so the same commands work on an lnurl-vault and
