@@ -22,11 +22,15 @@ cable.
 
 ## Getting Started
 
+It is not on npm yet. Build it from source:
+
 ```
-npx @forgesworn/notelocker info
+git clone https://github.com/forgesworn/notelocker.git
+cd notelocker && npm install && npm run build && npm link
+notelocker info
 ```
 
-Or install it globally with `npm i -g @forgesworn/notelocker`. It depends on
+It depends on
 `serialport`, a native module with prebuilt binaries for current Node on
 macOS, Linux and Windows.
 
