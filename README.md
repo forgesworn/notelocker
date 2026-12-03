@@ -26,15 +26,17 @@ e5f6a7b8  PENDING     0.000 sat  -          moneyer.dev
 
 ## Install
 
-```
-npx @forgesworn/notelocker info
-```
+It is not on npm yet. Build it from source:
 
-Or install it properly with `npm i -g @forgesworn/notelocker`.
+```
+git clone https://github.com/forgesworn/notelocker.git
+cd notelocker && npm install && npm run build && npm link
+notelocker info
+```
 
 It depends on `serialport`, which is a native module. That ships prebuilt
-binaries for current Node on macOS, Linux and Windows, so `npx` normally just
-works. On anything else you will need a build toolchain.
+binaries for current Node on macOS, Linux and Windows, so `npm install` normally
+just works. On anything else you will need a build toolchain.
 
 Node 22 or newer.
 
